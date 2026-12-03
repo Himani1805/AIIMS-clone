@@ -34,44 +34,65 @@
   <a href="support.html"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#fff" stroke-width="2"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg> Support</a>
 </nav>
 
-<section class="ug-page">
-  <div class="ug-head" style="margin-bottom:0">
-    <div>
-      <h1 style="font-size:28px">Notices</h1>
-      <p>Stay updated with the latest announcements, deadlines, and important information regarding registrations.</p>
+<section class="notice-wrap">
+  <div class="notice-page">
+    <div class="notice-head">
+      <h2><svg class="ico" style="color:#2563eb" viewBox="0 0 24 24"><use href="#i-bell"/></svg> Important Notices</h2>
+      <a href="index.html" class="go-back">&#8592; Go Back</a>
     </div>
-  </div>
-
-  <div class="support-hero">
-    <span class="support-badge">☆ Support Portal</span>
-    <h2>How can we help you today?</h2>
-    <p>Search our knowledge base or browse categories to find answers, guides, and FAQs.</p>
-    <div class="support-search"><span>🔍</span><input type="text" placeholder="Search for topics, articles, or questions..."></div>
-  </div>
-
-  <div class="support-cats">
-    <a href="academic-courses.html" class="support-cat"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#111827" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 4-10 5 10 5 10-5zM6 11v5c0 2 12 2 12 0v-5"/></svg><span><b>Academic Courses</b><small>12 resources</small></span></a>
-    <a href="recruitments.html" class="support-cat"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#111827" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="12" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg><span><b>Recruitments</b><small>9 resources</small></span></a>
-    <a href="student.html" class="support-cat"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#111827" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg><span><b>Student</b><small>15 resources</small></span></a>
-    <a href="#" class="support-cat"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#111827" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span><b>Miscellaneous</b><small>0 resources</small></span></a>
-  </div>
-
-  <div class="support-main">
-    <div class="support-list">
-      <div class="support-item"><span class="support-sec-icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 4-10 5 10 5 10-5zM6 11v5c0 2 12 2 12 0v-5"/></svg></span><span><b>Academic Courses</b><small>12 sections</small></span><span class="support-chev">⌄</span></div>
-      <div class="support-item"><span class="support-sec-icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="12" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></span><span><b>Recruitments</b><small>9 sections</small></span><span class="support-chev">⌄</span></div>
-      <div class="support-item"><span class="support-sec-icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></span><span><b>Student</b><small>15 sections</small></span><span class="support-chev">⌄</span></div>
-      <div class="support-item"><span class="support-sec-icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span><span><b>Miscellaneous</b><small>0 sections</small></span><span class="support-chev">⌄</span></div>
-      <div class="support-item"><span class="support-sec-icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span><span><b>General</b><small>1 sections</small></span><span class="support-chev">⌄</span></div>
+    <div class="notice-tabs">
+      <button class="nt-tab active" data-tab="important" type="button">Important Notice</button>
+      <button class="nt-tab" data-tab="misc" type="button">Miscellaneous Notice</button>
     </div>
-    <div class="support-help">
-      <p>Can't find what you're looking for?</p>
-      <h3>Our support team is here to help</h3>
-      <p>Submit a request and we'll respond within one business day.</p>
-      <button>Need More Help</button>
+    <div class="notice-filters">
+      <div class="nf-field"><label>Search</label><div class="nf-input"><svg class="ico" viewBox="0 0 24 24"><use href="#i-search"/></svg><input id="nf-q" type="text" placeholder="Search by title or content..."></div></div>
+      <div class="nf-field"><label>Course</label><div class="nf-input"><select id="nf-c"><option value="">Filter by Course</option><option value="INICET">INICET</option><option value="NORCET">NORCET</option><option value="Ph.D.">Ph.D.</option><option value="Faculty Recruitment">Faculty Recruitment</option></select></div></div>
+      <div class="nf-btns"><button id="nf-go" class="nf-search-btn" type="button"><svg class="ico" viewBox="0 0 24 24"><use href="#i-search"/></svg> Search</button><button id="nf-clear" class="nf-clear-btn" type="button">&#10005; Clear</button></div>
     </div>
+    <div class="notice-list" id="list-important">
+      <a class="notice-item" data-course="INICET" href="pdfs/schedule.pdf" target="_blank" rel="noreferrer"><span class="ni-title">Schedule online seat allocation INICET January 2027 session</span><span class="ni-meta"><svg class="ico" viewBox="0 0 24 24"><use href="#i-cal"/></svg> Published: 3 December 2026</span><span class="new-badge">NEW</span><span class="bell"><svg class="ico" viewBox="0 0 24 24"><use href="#i-bell"/></svg></span></a>
+      <a class="notice-item" data-course="INICET" href="pdfs/brochure.pdf" target="_blank" rel="noreferrer"><span class="ni-title">Information Brochure online seat allocation INICET January 2027 session</span><span class="ni-meta"><svg class="ico" viewBox="0 0 24 24"><use href="#i-cal"/></svg> Published: 3 December 2026</span><span class="new-badge">NEW</span><span class="bell"><svg class="ico" viewBox="0 0 24 24"><use href="#i-bell"/></svg></span></a>
+      <a class="notice-item" data-course="INICET" href="pdfs/faq.pdf" target="_blank" rel="noreferrer"><span class="ni-title">FAQ online seat allocation INICET January 2027 session</span><span class="ni-meta"><svg class="ico" viewBox="0 0 24 24"><use href="#i-cal"/></svg> Published: 3 December 2026</span><span class="new-badge">NEW</span><span class="bell"><svg class="ico" viewBox="0 0 24 24"><use href="#i-bell"/></svg></span></a>
+      <a class="notice-item" data-course="INICET" href="pdfs/how-to-fill.pdf" target="_blank" rel="noreferrer"><span class="ni-title">How to fill online seat allocation INICET January 2027 session</span><span class="ni-meta"><svg class="ico" viewBox="0 0 24 24"><use href="#i-cal"/></svg> Published: 3 December 2026</span><span class="new-badge">NEW</span><span class="bell"><svg class="ico" viewBox="0 0 24 24"><use href="#i-bell"/></svg></span></a>
+      <a class="notice-item" data-course="INICET" href="pdfs/guidelines.pdf" target="_blank" rel="noreferrer"><span class="ni-title">Guidelines IP Roster online seat allocation INICET January 2027 session</span><span class="ni-meta"><svg class="ico" viewBox="0 0 24 24"><use href="#i-cal"/></svg> Published: 3 December 2026</span><span class="new-badge">NEW</span><span class="bell"><svg class="ico" viewBox="0 0 24 24"><use href="#i-bell"/></svg></span></a>
+      <a class="notice-item" data-course="NORCET" href="#"><span class="ni-title">Notice No. 180/2026: Schedule of Skill Test for Group Code 37,41 &amp; 53 of CRE-5</span><span class="ni-meta"><svg class="ico" viewBox="0 0 24 24"><use href="#i-cal"/></svg> Published: 2 December 2026</span><span class="new-badge">NEW</span><span class="bell"><svg class="ico" viewBox="0 0 24 24"><use href="#i-bell"/></svg></span></a>
+      <a class="notice-item" data-course="Faculty Recruitment" href="#"><span class="ni-title">Revised List of eligible/Provisionally eligible/Not eligible/Not shortlisted candidates for the post of Assistant Professor of AIIMS-CAPFIMS</span><span class="ni-meta"><svg class="ico" viewBox="0 0 24 24"><use href="#i-cal"/></svg> Published: 1 December 2026</span><span class="new-badge">NEW</span><span class="bell"><svg class="ico" viewBox="0 0 24 24"><use href="#i-bell"/></svg></span></a>
+      <a class="notice-item" data-course="Ph.D." href="#"><span class="ni-title">Corrigendum No: 50/2026 Revised Scheduled for the Departmental Assessment in online mode for the Ph.D. Programme January 2027 Session</span><span class="ni-meta"><svg class="ico" viewBox="0 0 24 24"><use href="#i-cal"/></svg> Published: 30 November 2026</span><span class="new-badge">NEW</span><span class="bell"><svg class="ico" viewBox="0 0 24 24"><use href="#i-bell"/></svg></span></a>
+      <a class="notice-item" data-course="Faculty Recruitment" href="#"><span class="ni-title">Revised Programme of Interview to be held from 01/12/2026 to 05/12/2026 for the direct recruitment post of Assistant Professor for AIIMS, New Delhi</span><span class="ni-meta"><svg class="ico" viewBox="0 0 24 24"><use href="#i-cal"/></svg> Published: 25 November 2026</span><span class="new-badge">NEW</span><span class="bell"><svg class="ico" viewBox="0 0 24 24"><use href="#i-bell"/></svg></span></a>
+      <a class="notice-item" data-course="Faculty Recruitment" href="#"><span class="ni-title">Schedule for the interview of 02 faculty members for promotion to the next higher grade under Assessment Promotion Scheme-2026(APS-2026)</span><span class="ni-meta"><svg class="ico" viewBox="0 0 24 24"><use href="#i-cal"/></svg> Published: 23 November 2026</span><span class="new-badge">NEW</span><span class="bell"><svg class="ico" viewBox="0 0 24 24"><use href="#i-bell"/></svg></span></a>
+    </div>
+    <div class="notice-list" id="list-misc" hidden>
+      <a class="notice-item" data-course="INICET" href="#"><span class="ni-title">Guidelines for NRI candidates for INICET January 2027 session</span><span class="ni-meta"><svg class="ico" viewBox="0 0 24 24"><use href="#i-cal"/></svg> Published: 28 November 2026</span><span class="bell"><svg class="ico" viewBox="0 0 24 24"><use href="#i-bell"/></svg></span></a>
+      <a class="notice-item" data-course="Faculty Recruitment" href="#"><span class="ni-title">Correction in Advertisement for Faculty Recruitment 2026</span><span class="ni-meta"><svg class="ico" viewBox="0 0 24 24"><use href="#i-cal"/></svg> Published: 27 November 2026</span><span class="bell"><svg class="ico" viewBox="0 0 24 24"><use href="#i-bell"/></svg></span></a>
+      <a class="notice-item" data-course="" href="#"><span class="ni-title">Support Portal for AIIMS Exams - new help section added</span><span class="ni-meta"><svg class="ico" viewBox="0 0 24 24"><use href="#i-cal"/></svg> Published: 26 November 2026</span><span class="bell"><svg class="ico" viewBox="0 0 24 24"><use href="#i-bell"/></svg></span></a>
+    </div>
+    <div class="notice-pager"><span class="np-nav">&#8249;</span><button class="active" type="button">1</button><button type="button">2</button><button type="button">3</button><button type="button">4</button><button type="button">5</button><span>...</span><button type="button">72</button><span class="np-nav">&#8250;</span></div>
   </div>
 </section>
+<script>
+(function(){
+  var q=document.getElementById('nf-q'), c=document.getElementById('nf-c');
+  function applyFilter(){
+    var query=q.value.trim().toLowerCase(), course=c.value.toLowerCase();
+    document.querySelectorAll('.notice-list:not([hidden]) .notice-item').forEach(function(el){
+      var txt=el.textContent.toLowerCase(), tag=(el.getAttribute('data-course')||'').toLowerCase();
+      el.style.display = ((!query||txt.indexOf(query)>-1) && (!course||tag===course)) ? '' : 'none';
+    });
+  }
+  document.getElementById('nf-go').addEventListener('click',applyFilter);
+  q.addEventListener('input',applyFilter);
+  c.addEventListener('change',applyFilter);
+  document.getElementById('nf-clear').addEventListener('click',function(){q.value='';c.value='';applyFilter();});
+  document.querySelectorAll('.nt-tab').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('.nt-tab').forEach(function(x){x.classList.toggle('active',x===b);});
+      document.getElementById('list-important').hidden = b.getAttribute('data-tab')!=='important';
+      document.getElementById('list-misc').hidden = b.getAttribute('data-tab')!=='misc';
+      applyFilter();
+    });
+  });
+})();
+</script>
 
 <footer>
   <div class="foot-grid">
