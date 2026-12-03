@@ -9,13 +9,13 @@ a{color:#1d4ed8;text-decoration:none}
 .ticker span{display:inline-block;padding-left:8px;white-space:nowrap;animation:tick 38s linear infinite}
 .ticker:hover span{animation-play-state:paused}
 @keyframes tick{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
-.top-header{display:flex;justify-content:space-between;align-items:center;background:#fff;padding:10px 18px;box-shadow:0 1px 4px #0001}
-.brand{display:flex;align-items:center;gap:10px}
-.black-logo{height:48px;width:auto;max-width:320px;object-fit:contain;display:block}
+.top-header{display:flex;justify-content:space-between;align-items:center;background:#fff;padding:14px 36px;min-height:84px;box-shadow:0 1px 4px #0001;gap:20px}
+.brand{display:flex;align-items:center;gap:12px}
+.black-logo{height:56px;width:auto;max-width:360px;object-fit:contain;display:block}
 .logo-text b{font-style:italic;font-size:18px}
 .logo-text small{display:block;font-size:7px;letter-spacing:.5px}
-.header-actions{display:flex;gap:8px}
-.header-actions button{background:#1e3a8a;color:#fff;border:0;border-radius:6px;padding:8px 14px;font-size:13px;font-weight:700;cursor:pointer}
+.header-actions{display:flex;gap:10px;flex-shrink:0}
+.header-actions button{background:#1e3a8a;color:#fff;border:0;border-radius:6px;padding:10px 18px;font-size:13px;font-weight:700;cursor:pointer}
 .main-nav{background:#1e3a8a;display:flex;flex-wrap:wrap;gap:2px;padding:0 10px}
 .main-nav a{color:#fff;padding:12px 14px;font-size:13px;font-weight:600}
 .main-nav a:hover{background:#1d4ed8}
