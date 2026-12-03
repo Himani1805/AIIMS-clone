@@ -1,0 +1,115 @@
+/* Polish layer for AIIMS Institute Main Portal (additive, loads after main-portal.css) */
+
+/* Hindi button in top bar */
+.hindiBtn {
+  background: #fff; color: #B54321; border: 1px solid #B54321;
+  border-radius: 4px; font-size: 13px; padding: 2px 8px; cursor: pointer;
+  align-self: center;
+}
+.hindiBtn:hover { background: #B54321; color: #fff; }
+
+/* Search box */
+#searchBar { display: flex; align-items: center; gap: 8px; }
+#searchBar input {
+  padding: 7px 10px; border: 1px solid #ccc; border-radius: 4px;
+  font-size: 13px; width: 200px; outline: none;
+}
+#searchBar input:focus { border-color: #B54321; box-shadow: 0 0 0 2px rgba(181,67,33,.15); }
+
+/* Slider dots */
+#dotsNav {
+  position: absolute; bottom: 14px; left: 50%; transform: translateX(-50%);
+  display: flex; gap: 8px; z-index: 5;
+}
+#dotsNav .dot {
+  width: 13px; height: 13px; border-radius: 50%;
+  background: rgba(255,255,255,.55); border: 1px solid rgba(0,0,0,.25);
+  cursor: pointer; transition: background .25s;
+}
+#dotsNav .dot.active { background: #fff; transform: scale(1.15); }
+#scroll { position: relative; overflow: hidden; }
+.mySlides { object-fit: cover; width: 100%; }
+
+/* Gallery carousel */
+#galleryWrap { position: relative; }
+#galleryImage {
+  overflow-x: auto; scroll-snap-type: x mandatory;
+  scrollbar-width: none; padding: 10px 4px;
+}
+#galleryImage::-webkit-scrollbar { display: none; }
+#galleryImage div { scroll-snap-align: start; flex: 0 0 auto; }
+.galBtn {
+  position: absolute; top: 50%; transform: translateY(-50%); z-index: 5;
+  width: 44px; height: 44px; border-radius: 50%; border: none;
+  background: rgba(30,30,30,.75); color: #fff; font-size: 20px; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+}
+.galBtn:hover { background: rgba(181,67,33,.9); }
+.galPrev { left: 14px; }
+.galNext { right: 14px; }
+
+/* Back to top */
+#toTop {
+  position: fixed; right: 22px; bottom: 22px; z-index: 999;
+  width: 46px; height: 46px; border: none; border-radius: 4px;
+  background: #B54321; color: #fff; font-size: 24px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,.3);
+  opacity: 0; pointer-events: none; transition: opacity .3s;
+}
+#toTop.show { opacity: 1; pointer-events: auto; }
+#toTop:hover { background: #8d3317; }
+
+/* High-contrast theme (Default Theme icons) */
+body.hc, body.hc #root, body.hc #root * {
+  background-color: #000 !important; color: #fff !important;
+  border-color: #fff !important;
+}
+body.hc #headerImg { background-image: none !important; }
+body.hc a { color: #ffd75e !important; }
+
+/* Tablet (758px - 1100px): nav wraps, sections stack gracefully */
+@media (min-width: 758px) and (max-width: 1100px) {
+  #navBar { height: auto; flex-wrap: wrap; padding: 8px 10px; row-gap: 6px; }
+  #header { flex-wrap: wrap; }
+  #details { flex-wrap: wrap; margin: 40px 20px; }
+  #details div { width: 30%; }
+  #members { flex-wrap: wrap; gap: 16px; }
+  #informationBlock { flex-wrap: wrap; }
+  #youtubeSection { flex-direction: column; align-items: center; gap: 14px; }
+  #youtubeSection div iframe { width: 100%; max-width: 720px; height: auto; aspect-ratio: 16 / 9; }
+  #galleryImage div { width: 22%; }
+  #footerMenu { flex-wrap: wrap; height: auto; gap: 16px; }
+  #copyRight { flex-wrap: wrap; }
+  .title p { font-size: 1.2em; }
+  #searchBar input { width: 130px; }
+}
+
+/* Phone (up to 575px) */
+@media (max-width: 575px) {
+  #header { flex-direction: column; align-items: center; gap: 8px; }
+  #headerImg { flex-direction: column; align-items: center; height: auto; padding: 14px; gap: 10px; }
+  .logo, .title, #photos { width: 100%; text-align: center; }
+  .title p { font-size: 1.05em; }
+  #photos { align-items: center; }
+  #searchBar { justify-content: center; }
+  #searchBar input { width: 170px; }
+  #navBar { height: auto; flex-direction: column; gap: 2px; padding: 10px; }
+  #navBar div { width: 100%; text-align: center; }
+  #scrollButton { top: 45%; }
+  .button { padding: 8px 14px; }
+  #details { margin: 24px 10px; flex-wrap: wrap; gap: 8px; }
+  #details div { width: 48%; }
+  #details div img { width: 96px; margin: 10px; }
+  #members { flex-direction: column; gap: 12px; }
+  #informationBlock { flex-direction: column; }
+  #youtubeSection { flex-direction: column; align-items: center; gap: 12px; padding: 10px; }
+  #youtubeSection div { width: 100%; }
+  #youtubeSection div iframe { width: 100%; height: auto; aspect-ratio: 16 / 9; }
+  #galleryImage { flex-wrap: nowrap; }
+  #galleryImage div { width: 62%; }
+  #footerMenu { flex-direction: column; height: auto; align-items: flex-start; gap: 10px; }
+  #footerMenu div, #footerMenu div li, #footerMenu div a { width: 100%; }
+  #copyRight { flex-direction: column; align-items: center; text-align: center; }
+  .galBtn { width: 34px; height: 34px; font-size: 16px; }
+  #toTop { right: 14px; bottom: 14px; width: 40px; height: 40px; }
+}
