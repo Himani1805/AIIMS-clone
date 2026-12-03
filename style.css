@@ -19,9 +19,9 @@ a{color:#1d4ed8;text-decoration:none}
 .header-actions button:hover{background:#13137a}
 .tr-btn .big-t{font-size:20px;line-height:1}
 .tr-btn .small-t{font-size:11px;line-height:1;margin-left:-1px}
-.main-nav{background:#1a1a9e;display:flex;flex-wrap:wrap;gap:2px;padding:0 20px}
-.main-nav a{color:#fff;padding:9px 12px;font-size:12px;font-weight:600;display:flex;align-items:center;gap:5px}
-.main-nav a svg{width:14px;height:14px;flex-shrink:0}
+.main-nav{background:#1a1a9e;display:flex;flex-wrap:wrap;gap:6px;padding:8px 28px}
+.main-nav a{color:#fff;padding:12px 18px;font-size:15px;font-weight:600;display:flex;align-items:center;gap:9px}
+.main-nav a svg{width:18px;height:18px;flex-shrink:0}
 .main-nav a:hover{background:#1d4ed8}
 .hero{min-height:320px;display:flex;align-items:center;padding:28px 36px;background:linear-gradient(90deg,rgba(255,255,255,.92) 32%,rgba(255,255,255,.15) 60%,rgba(255,255,255,0)),url('https://www.aiims.edu/images/com_fwgallery/files/806/mid_aiims-entrance.JPG') center right/cover no-repeat}
 .hero-left{max-width:520px;position:relative}
