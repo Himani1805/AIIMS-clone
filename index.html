@@ -1,409 +1,94 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AIIMS Clone</title>
-    <link rel="stylesheet" href="./style.css">
-    <link rel="stylesheet" href="respnosive.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AIIMS, New Delhi - Assessment & Examination Registration Portal</title>
+<link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    <div id="root">
-        <div id="header">
-            <div>
-                <img src="https://cdn1.iconfinder.com/data/icons/essential-21/129/uncheck-128.png" alt="" width="36">
-                <img src="https://cdn0.iconfinder.com/data/icons/black-box/64/box-substract-128.png" alt="" width="36">
-                <h6>Default Theme</h6>
-            </div>
-            <div>
-                <h6><a href="">Intranet Access  |  @gsuite.aiims.edu  |  Skip to main</a> </h6>
-            </div>
-            <div>
-                <img src="https://www.aiims.edu/modules/mod_ppc_fastfont/img/20fontincrease.png" alt="" width="36">
-                <img src="https://www.aiims.edu/modules/mod_ppc_fastfont/img/20fontreset.png" alt="" width="36">
-                <img src="https://www.aiims.edu/modules/mod_ppc_fastfont/img/20fontdecrease.png" alt="" width="36">
-            </div>
+<div class="notice-bar"><span class="warn">⚠ Important Notices:</span> <a href="#">Notice No. 180/2026: Schedule of Skill Test for Group Code 37,41 &amp; 53 of CRE-5</a> | <a href="#">Results</a></div>
 
-            <div>
-                <h6><a href="">Screen Reader Access</a></h6>
-                <button onclick="Hindi"></button>
-                <img src="https://www.aiims.edu/images/twitter.png" alt="" width="36">
-                <img src="https://www.aiims.edu/images/youtube.png" alt="" width="36">
-            </div>
-        </div>
-        <hr>
-        <div id="headerImg" >
-            <div class="logo">
-                <img src="https://www.aiims.edu/images/banners/aiims.png" alt="" width="150"/>
-            </div>
-            <div class="title">
-                <p>अखिल भारतीय आयुर्विज्ञान संस्थान, नई दिल्ली</p>
-                <p> All India Institute Of Medical Sciences, New Delhi</p>
-            </div>
-            <div id="photos">
-                <div id="test">
-                    <li><a href="OPD Appointments">OPD Appointments</a></li>
-                    <li><a href="AIIMS Dashboard">AIIMS Dashboard</a></li>
-                    <li><a href="ORBO Donar Pledge Form">ORBO Donar Pledge Form</a></li>
-                    <li><a href="48th Convocation 2023---Photos">48th Convocation 2023---Photos</a></li>    
+<header class="top-header">
+  <div class="brand"><span class="logo-icon">✚</span><span class="logo-text"><b>AIIMS Exams</b><small>ALL INDIA INSTITUTE OF MEDICAL SCIENCES<br>New Delhi</small></span></div>
+  <div class="header-actions"><button>About</button><button>Tr</button><button class="user-btn">👤</button></div>
+</header>
 
-                </div>
-                <div id="searchBar">
-                    <input type="text" placeholder="Search" width="50" />
-                    <img src="https://www.aiims.edu/templates/zt_genius/images/search.png" alt="" width="15" />
-                </div>
+<nav class="main-nav">
+  <a href="#">⌂</a><a href="#">🎓 Academic Courses</a><a href="#">💼 Recruitments</a><a href="#">🗂 Student</a><a href="#">📅 Key Dates</a><a href="#">🔔 Notices</a><a href="#">📞 Contact</a><a href="#">✋ Support</a>
+</nav>
 
-            </div>    
+<section class="hero">
+  <div class="hero-left">
+    <div class="seal">⚕<small>अखिल भारतीय आयुर्विज्ञान संस्थान<br>ALL INDIA INSTITUTE OF MEDICAL SCIENCES</small></div>
+    <h1>AIIMS, New Delhi</h1>
+    <p><b>Assessment &amp; Examination Registration Portal -<br>Upholding Excellence in Medical Education.</b></p>
+  </div>
+</section>
 
-            <!-- <div id="headerImage">
-            </div> -->
-
-        </div>
-        <div id="navBar">
-            <div>
-                <li><a href="Home">Home</a></li>
-            </div>
-            <div>
-                <li><a href="About Us">About Us</a></li>
-                <!-- <li><a href="Introduction">Introduction</a></li> -->
-
-
-            </div>
-            <div>
-                <li><a href="Departments & Centers">Departments & Centers</a></li>
-
-
-            </div>
-            <div>
-                <li><a href="Tenders">Tenders</a></li>
-
-
-            </div>
-            <div>
-                <li><a href="Appointments">Appointments</a></li>
-
-
-            </div>
-            <div>
-                <li><a href="Research">Research</a></li>
-
-
-            </div>
-            <div>
-                <li><a href="Librarys">Librarys</a></li>
-
-
-            </div>
-            <div>
-                <li><a href="Events">Events</a></li>
-
-
-            </div>
-            <div>
-                <li><a href="Notices">Notices</a></li>
-
-
-            </div>
-            <div>
-                <li><a href="Resident's Corner">Resident's Corner</a></li>
-
-
-            </div>
-            <div>
-                <li><a href="Academic Section">Academic Section</a></li>
-
-
-            </div>
-            <div>
-                <li><a href="NIRF">NIRF</a></li>
-
-
-            </div>
-            <div>
-                <li><a href="Attendance Dashboard">Attendance Dashboard</a></li>
-
-
-            </div>
-            <div>
-                <li><a href="Reservation Roaster">Reservation Roaster</a></li>
-
-
-            </div>
-
-        </div>
-        <div id="scroll">
-            <img class ="mySlides" src="https://www.aiims.edu/images/layerslider/genius/rslide4.jpg" alt="" width=""/>
-            <img class ="mySlides" src="https://www.aiims.edu/images/layerslider/genius/rslide1.jpg" alt=""/>
-            <img class ="mySlides" src="https://www.aiims.edu/images/layerslider/genius/rslide2.jpg" alt=""/>
-            <img class ="mySlides" src="https://www.aiims.edu/images/layerslider/genius/rslide6.jpg" alt=""/>
-            <img class ="mySlides" src="https://www.aiims.edu/images/layerslider/genius/rslide5.jpg" alt=""/>
-            <img class ="mySlides" src="https://www.aiims.edu/images/layerslider/genius/rslide3.jpg" alt=""/>
-
-        </div>  
-        <div id="scrollButton">
-            <button class="button" onclick="minusDivs(-1)">&#10094;</button>
-            <button class="button" onclick="plusDivs(1)">&#10095;</button>
-        </div>           
-
-        </div>
-        <div id="details">
-            <div>
-                <img src="https://cdn2.iconfinder.com/data/icons/health-care-and-first-responders/64/doctor-white-male-coronavirus-128.png" alt="">
-                <h4>Faculty</h4>
-            </div>
-            <div>
-                <img src="https://cdn3.iconfinder.com/data/icons/coronavirus-flat-1/32/coronavirus-06-128.png" alt="">
-                <h4>Patient</h4>
-            </div>
-            <div>
-                <img src="https://cdn0.iconfinder.com/data/icons/streamline-emoji-1/48/129-man-student-1-128.png" alt="">
-                <h4>Student</h4>
-            </div>
-            <div>
-                <img src="https://cdn4.iconfinder.com/data/icons/gray-toolbar-8/512/xxx047-128.png" alt="">
-                <h4>Employee</h4>
-            </div>
-            <div>
-                <img src="https://cdn0.iconfinder.com/data/icons/school-and-university-5/124/Vendor-retailer-grocery-goods-merchandise-128.png" alt="">
-                <h4>Vendor</h4>
-            </div>
-            <div>
-                <img src="https://cdn0.iconfinder.com/data/icons/occupation-002/64/occupation-work-job-employee-128.png" alt="">
-                <h4>Visitor</h4>
-            </div>
-
-        </div>
-        <div id="main">
-            <div id="healthDiv">
-                <div>
-                    <p>
-                        Minister of Health and Family Welfare 
-                    </p>
-                </div>
-                <div id="members">
-                    <div>
-                        <img src="https://www.aiims.edu/images/pdf/HFM.jpg" alt="" width="125">
-                        <p>
-                            Dr. Mansukh Mandaviya                                
-                        </p>
-                    </div>
-                    <div>
-                        <img src="https://www.aiims.edu/images/pdf/moshm.jpg" alt="" width="125">
-                        <p>
-                            Prof. S. P. Singh Baghel
-                        </p>
-                        <p>
-                            Hon'ble Minister of State
-                        </p>
-                    </div>
-                    <div>
-                        <img src="https://www.aiims.edu/images/pdf/mos.jpg" alt="" width="125">
-                        <p>
-                            Dr. Bharati Pravin Pawar                             
-                        </p>
-                        <p>
-                            Hon'ble Minister of State
-                        </p>
-                    </div>
-                    <div>
-                        <img src="https://www.aiims.edu/images/pdf/director-221.jpg" alt="" width="125">
-                        <h4>Dr. M Srinivas</h4>
-                        <p>
-                            Director AIIMS
-                        </p>
-                    </div>  
-
-                </div>
-  
-            </div>
-            <div id="informationBlock">
-                <!-- <div id="information"> -->
-                    <div class="infoBlock">
-                        <div >
-                            <h5>What's New</h5>
-                            <!-- <img src="https://www.aiims.edu/media/com_zo2framework/images/glyphicons-halflings.png" alt="" width="20"> -->
-                            <p><a href="">AIIMS swachhata Wall</a></p>
-                            <p><a href="">AIIMS INITIATIVE INTO NBAL ACCREDIATION </a></p>
-                            <p><a href="">Telemedicine Practice Guidlines</a></p>
-                            <p><a href="">Frequently Asked Questions (FAQs) on Telemedicine Practice Guidlines</a></p>
-                            <p><a href="">NABL Certification Microbiology</a></p>
-                            <p><a href="">Mobile App for AIIMS Antibiotic Policy</a></p>
-                            <p><a href="">Online Application for Newly join Postgraduates</a></p>
-                            <p><a href="">Online Application for Undergradutes.</a></p>
-                            <p><a href="">Launch for the Healthy Apply Smile APP</a></p>
-                            <p><a href="">PRAKASHMAY Training</a></p>
-                            <p><a href="">Centre for Advance Research and Excellence in Neuromodulation (CARE) </a></p>
-                        </div>
-                    </div>
-            
-                    <div class="infoBlock">
-                        <div>
-                            <h5>INFORMATION RELATED TO COVID-19</h5>
-                            <p><a href="">Covid-19 in Children - Case Interactive Session by AIIMS,, New Delhi</a></p>
-                            <p><a href="">National Grand Rounds on COVID-19 on 27th January 2021(21/01/2021)</a></p>
-                            <p><a href="">National Grand Rounds on COVID-19 on 06th January 2021(02/01/2021)</a></p>
-                        </div>
-
-                    </div>
-                    <div class="infoBlock">
-                        <div>
-                            <h5>Pateint Care</h5>
-                            <p><a href="">Prevention of transmission of infection in a healthcare stting for 2019-nCoV</a></p>
-                            <p><a href="">OPD Appointment Booking on Telephone :011-26589142</a></p>
-                            <p><a href="">CONTROL ROOM-MSSO(Emergency)for information on availability of beds with ventilator in emergency on Telephone : 011-26596428</a></p><br>
-                            <p><a href="">Patient Portal</a></p>
-                            <p><a href="">Patient Appointment Dashboard</a></p>
-                            <p><a href="">National Poison Information Centre (24x7)</a></p>
-
-                        </div>
-                    </div>
-                <!-- </div>         -->
-
-            </div>
-            <div id="youtubeSection">
-                <div>
-                    <h5>AIIMS Channel</h5>
-                    <iframe width="720" height="420" src="https://www.youtube.com/embed/lk4ZfMNA4V8" title="AIIMS New Delhi : 67th Institute Day Celebration, 25th September 2022" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-                </div>
-                <div>
-                    <h5>Legacy of Excellence</h5>
-                    <iframe width="720" height="420" src="https://www.youtube.com/embed/lk4ZfMNA4V8" title="AIIMS New Delhi : 67th Institute Day Celebration, 25th September 2022" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-                </div>
-
-            </div>
-
-        </div>
-        <div id="gallery">
-            <div id="galleryHeader">
-                <p>Gallery</p> 
-            </div>
-            <div id="galleryImage">
-                <div>
-                    <img src="https://www.aiims.edu/images/com_fwgallery/files/806/mid_dsc5474.JPG" alt="" >
-                    <p>Institute Day</p>
-                </div>
-                <div>
-                    <img src="https://www.aiims.edu/images/com_fwgallery/files/806/mid_dsc-0052-ch-1.jpg" alt="">
-                    <p>Importanat Visits/Events</p>
-                </div>
-                <div>
-                    <img src="https://www.aiims.edu/images/com_fwgallery/files/806/mid_dscf0007.JPG" alt="">
-                    <p>Vintage Photos</p>
-                </div>
-                <div>
-                    <img src="https://www.aiims.edu/images/com_fwgallery/files/806/mid_aiims-entrance.JPG" alt="">
-                    <p>AIIMS at a Glance</p>
-                </div>
-                <div>
-                    <img src="https://www.aiims.edu/images/com_fwgallery/files/863/mid_dsc-8897.JPG" alt="">
-                    <p>AIIMS Swachatta</p>
-                </div>
-    
-            </div>
-
-        </div>
-        <div id="footer">
-            <div id="footerMenu">
-                <div>
-                    <h3>Contact Us</h3>
-                    <img src="https://cdn4.iconfinder.com/data/icons/symbol-blue-set-1/100/Untitled-2-09-128.png" alt="" width="20">
-                    <p>
-                        All India Institute of Medical Sciences                
-                    </p>
-                    <img src="https://cdn4.iconfinder.com/data/icons/symbol-blue-set-1/100/Untitled-2-09-128.png" alt="" width="20">
-                    <p>
-                        Ansari Nagar, New Delhi - 110029
-                    </p>
-                    <p>
-                        Board Number : +91-11-26588500 / 26588700
-                    </p>
-                    <p>
-                        Fax : +91-11-26588663 / 26588641
-                    </p>
-                    <a href="Important E-mail Addresses at AIIMS">Important E-mail Addresses at AIIMS</a>
-    
-                </div>
-                <div>
-                    <h3>Important Links</h3>
-                    <li><a href="Citizen Charter">Citizen Charter</a></li>
-                    <li><a href="AIIMS online Donation">AIIMS online Donation</a></li>
-                    <li><a href="AIIMS offline Donation">AIIMS offline Donation</a></li>
-                    <li><a href="Right To Information Act 2005">Right To Information Act 2005</a></li>
-                    <li><a href="Proactive Disclosure">Proactive Disclosure</a></li>
-                    <li><a href="MoHFW">MoHFW</a></li>
-                    <li><a href="NGOs Associated with AIIMS">NGOs Associated with AIIMS</a></li>
-                    <li><a href="Mission Delhi">Mission Delhi</a></li>
-                    <li><a href="Mera Aspatal">Mera Aspatal</a></li>
-                    <li><a href="Hamara AIIMS">Hamara AIIMS</a></li>
-    
-                </div>
-                <div>
-                    <h3>Others AIIMS</h3>
-                    <li><a href="AIIMS Bhubaneswar">AIIMS Bhubaneswar</a></li>
-                    <li><a href="AIIMS Jodhpur">AIIMS Jodhpur</a></li>
-                    <li><a href="AIIMS Patna">AIIMS Patna</a></li>
-                    <li><a href="AIIMS Raipur">AIIMS Raipur</a></li>
-                    <li><a href="AIIMS Rishikesh">AIIMS Rishikesh</a></li>
-                    <li><a href="AIIMS Bhopal">AIIMS Bhopal</a></li>
-                    <li><a href="AIIMS Kalyani">AIIMS Kalyani</a></li>
-                </div>    
-                
-            </div>
-            <div id="bottom">
-                <div>
-                    <img src="https://www.aiims.edu/images/india_gov_in.png" alt="">
-                </div>
-                <div id="copyRight">
-                    <p>
-                        Copyright © AIIMS, New Delhi, All rights reserved.  
-                    </p>
-                    <p>
-                        Disclaimer
-                    </p>
-                    <p>
-                        Website Policy
-                    </p>
-                    <p>
-                        Privacy Policy for Mobile Apps
-                    </p>
-
-                </div>
-                <div>
-                    
-                </div>
-            </div>
-    
-        </div>
-        <div>
-            <p>BCMath lib not installed. RSA encryption unavailable</p>
-        </div>
+<section class="exam">
+  <h2>Examination Section</h2>
+  <p class="exam-desc">The Examination Section at AIIMS New Delhi is a vital pillar of the institute's academic framework, ensuring smooth, secure, and transparent conduct of examinations. From scheduling and paper preparation to result processing, it upholds the highest standards of integrity and fairness. Through its commitment to excellence and regulatory compliance, the Section plays a key role in advancing AIIMS's mission of education, research, and patient care.</p>
+  <div class="cards">
+    <div class="card">
+      <div class="card-icon blue">🎓</div>
+      <h3>Academic Courses</h3><p class="sub">Academic Courses</p>
+      <p>Apply for entrance examinations to various AIIMS academic programs including MBBS, BSc Nursing, MSc, MOS and other healthcare-related disciplines.</p>
+      <div class="tags"><span>Medicine</span><span>Dentistry</span><span>Nursing</span><span>Biotechnology</span><span>Paramedical</span></div>
+      <button class="btn btn-blue">Explore Now ›</button>
     </div>
+    <div class="card">
+      <div class="card-icon green">👜</div>
+      <h3>Recruitments</h3><p class="sub">Recruitments</p>
+      <p>Apply for AIIMS recruitment exams including NORCET, faculty posts, research positions and other central recruitment opportunities.</p>
+      <div class="tags"><span>CRE</span><span>APS</span><span>SR/SD</span><span>Faculty Recruitment</span><span>NORCET</span><span>ICMR</span><span>REGA</span><span>JR</span></div>
+      <button class="btn btn-green">Explore Now ›</button>
+    </div>
+    <div class="card">
+      <div class="card-icon purple">👥</div>
+      <h3>Student</h3><p class="sub">Student (Professional Examinations)</p>
+      <p>Register for professional examinations for AIIMS students enrolled in UG, PG, super-specialty, and doctoral courses.</p>
+      <div class="tags"><span>Undergraduate</span><span>Super-specialization</span><span>Postgraduate</span><span>Doctoral</span></div>
+      <button class="btn btn-purple">Explore Now ›</button>
+    </div>
+  </div>
+</section>
 
-    
+<section class="two-col">
+  <div class="col">
+    <h2>🔍 Results &amp; Announcements</h2>
+    <p class="col-desc">Access your examination results, application status, and download official certificates from our secure portal.</p>
+    <div class="item blue-item"><a href="#">Ph.D. Thesis Public Defence Mr. Vivek kumar, Department of Reproductive Biology</a><span>🆕</span><em>📅 Published: 3 December 2026</em></div>
+    <div class="item blue-item"><a href="#">Result of Online Seat Allocation of NORCET-11</a><span>🆕</span><em>📅 Published: 2 December 2026</em></div>
+    <div class="item blue-item"><a href="#">Ph.D. Thesis Public Defence Dr. Vadanya Shrivastava, Department of Biochemistry</a><em>📅 Published: 30 November 2026</em></div>
+    <div class="item blue-item"><a href="#">List of all provisionally qualified candidates who appeared in the Ph.D. Programme Entrance Examination (Stage-I &amp; II) for the January 2027 session held on 21st November 2026</a><em>📅 Published: 27 November 2026</em></div>
+    <div class="item blue-item"><a href="#">Ph.D. Thesis Public Defence Ms. Nivedita Vats, Department of Biophysics</a><em>📅 Published: 27 November 2026</em></div>
+    <div style="text-align:left;margin-top:16px"><button class="outline-blue">View All Results ›</button></div>
+  </div>
+  <div class="col">
+    <h2>🔔 Important Notices</h2>
+    <p class="col-desc">Stay updated with the latest announcements, deadlines, and important information regarding registrations.</p>
+    <div class="item red-item"><a href="#">Notice No. 180/2026: Schedule of Skill Test for Group Code 37,41 &amp; 53 of CRE-5</a><span>🆕</span><em>📅 Published: 2 December 2026</em></div>
+    <div class="item red-item"><a href="#">Revised List of eligible/Provisionally eligible/Not eligible/Not shortlisted candidates for the post of Assistant Professor of AIIMS-CAPFIMS</a><em>📅 Published: 1 December 2026</em></div>
+    <div class="item red-item"><a href="#">Corrigendum No: 50/2026 Revised Scheduled for the Departmental Assessment in online mode for the Ph.D. Programme January 2027 Session</a><em>📅 Published: 30 November 2026</em></div>
+    <div class="item red-item"><a href="#">Revised Programme of Interview to be held from 01/12/2026 to 05/12/2026 for the direct recruitment post of Assistant Professor for AIIMS, New Delhi</a><em>📅 Published: 25 November 2026</em></div>
+    <div class="item red-item"><a href="#">Schedule for the interview of 02 faculty members for promotion to the next higher grade under Assessment Promotion Scheme-2026(APS-2026)</a><em>📅 Published: 23 November 2026</em></div>
+    <div style="text-align:right;margin-top:16px"><button class="outline-red">View All Notices ›</button></div>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-grid">
+    <div>
+      <div class="seal small">⚕</div>
+      <img class="foot-img" src="https://www.aiims.edu/images/com_fwgallery/files/806/mid_aiims-entrance.JPG" alt="AIIMS building">
+      <p>Assessment &amp; Examination Registration Portal, Upholding Excellence in Medical Education.</p>
+      <span class="play">▶ GET IT ON Google Play</span>
+    </div>
+    <div><h3>Quick Links</h3><a href="#">AIIMS, New Delhi - Institute Main Portal</a><a href="#">Home</a><a href="#">Academic Courses</a><a href="#">Recruitments</a><a href="#">Key Dates</a><a href="#">Notices</a><a href="#">Miscellaneous Notice</a><a href="#">Support</a></div>
+    <div><h3>Contact</h3><p>📍 <b>Address</b><br>1st Floor, Convergence Block, Sri Aurobindo Marg, Ansari Nagar, AIIMS, New Delhi 110029</p></div>
+  </div>
+  <div class="foot-bar"><span>Copyright © All India Institute of Medical Sciences, New Delhi. All rights Reserved</span><span><a href="#">Privacy Policy</a> <a href="#">Terms of Service</a> <a href="#">Refund &amp; Cancellation Policy</a></span></div>
+</footer>
 </body>
-<script>
-    var slideIndex = 1;
-    showDivs(slideIndex);
-    function minusDivs(n) {
-      showDivs(slideIndex -= n);
-    }
-    
-    function plusDivs(n) {
-      showDivs(slideIndex += n);
-    }
-    
-    function showDivs(n) {
-      var i;
-      var x = document.getElementsByClassName("mySlides");
-      if (n > x.length) {slideIndex = 1}
-      if (n < 1) {slideIndex = x.length}
-      for (i = 0; i < x.length; i++) {
-        x[i].style.display = "none";  
-      }
-      x[slideIndex-1].style.display = "block";  
-    }
-    </script>
-
 </html>
