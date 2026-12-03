@@ -17,6 +17,8 @@ a{color:#1d4ed8;text-decoration:none}
 .header-actions{display:flex;gap:12px;flex-shrink:0}
 .header-actions button{background:#1a1a9e;color:#fff;border:0;border-radius:10px;padding:12px 22px;font-size:15px;font-weight:800;cursor:pointer;min-width:84px;height:46px;display:flex;align-items:center;justify-content:center}
 .header-actions button:hover{background:#13137a}
+.tr-btn .big-t{font-size:17px;line-height:1}
+.tr-btn .small-r{font-size:11px;line-height:1;margin-left:-1px}
 .main-nav{background:#1e3a8a;display:flex;flex-wrap:wrap;gap:2px;padding:0 10px}
 .main-nav a{color:#fff;padding:9px 12px;font-size:12px;font-weight:600;display:flex;align-items:center;gap:5px}
 .main-nav a svg{width:14px;height:14px;flex-shrink:0}
