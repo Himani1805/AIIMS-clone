@@ -7,9 +7,14 @@
 .hindiLink { color: #000; text-decoration: none; font-size: 14px; align-self: center; }
 .hindiLink:hover { text-decoration: underline; color: #B54321; }
 
+/* Right-side links: small, tight like target */
+#photos #test li, #photos #test li a { font-size: 12px; line-height: 1.4; }
+
 /* Blue underlined links (Swasth Nari / Body donation) */
-#test .blueLink { color: #0000EE; text-decoration: underline; font-size: 13px; }
+#test .blueLink { color: #0000EE; text-decoration: underline; font-size: 12px; }
 #test .blueLink:hover { color: #B54321; }
+/* Swasth Nari link is struck-through on target */
+#test .sLink { text-decoration: line-through; }
 
 /* Hindi button in top bar */
 .hindiBtn {
