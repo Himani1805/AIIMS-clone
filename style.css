@@ -61,7 +61,7 @@ a{color:#1d4ed8;text-decoration:none}
 .dl svg,.bell svg{width:16px;height:16px;stroke-width:3}
 .view-all{margin-top:16px;display:flex}
 .view-all.end{justify-content:flex-end}
-.outline-blue,.outline-red{background:#fff;border:1px solid currentColor;border-radius:6px;padding:10px 16px;font-weight:700;font-size:14px;cursor:pointer;font-family:inherit}
+.outline-blue,.outline-red{background:#fff;border:1px solid currentColor;border-radius:6px;padding:12px 16px;font-weight:700;font-size:14px;cursor:pointer;font-family:inherit}
 .outline-blue{color:#1d4ed8}.outline-red{color:#c8374a}
 footer{background:#0f172a;color:#e5e7eb;margin-top:8px}
 .foot-grid{display:grid;grid-template-columns:1.2fr 1fr 1.2fr;gap:36px;max-width:1200px;margin:0 auto;padding:44px 20px}
