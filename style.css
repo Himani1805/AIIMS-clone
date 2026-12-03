@@ -20,8 +20,8 @@ a{color:#1d4ed8;text-decoration:none}
 .tr-btn .big-t{font-size:20px;line-height:1}
 .tr-btn .small-t{font-size:11px;line-height:1;margin-left:-1px}
 .main-nav{background:#1a1a9e;display:flex;flex-wrap:wrap;gap:6px;padding:8px 28px}
-.main-nav a{color:#fff;padding:14px 20px;font-size:18px;font-weight:700;display:flex;align-items:center;gap:10px}
-.main-nav a svg{width:22px;height:22px;flex-shrink:0}
+.main-nav a{color:#fff;padding:14px 20px;font-size:17px;font-weight:500;display:flex;align-items:center;gap:10px}
+.main-nav a svg{width:20px;height:20px;flex-shrink:0}
 .main-nav a:hover{background:#13137a}
 .hero{min-height:320px;display:flex;align-items:center;padding:28px 36px;background:linear-gradient(90deg,rgba(255,255,255,.92) 32%,rgba(255,255,255,.15) 60%,rgba(255,255,255,0)),url('https://www.aiims.edu/images/com_fwgallery/files/806/mid_aiims-entrance.JPG') center right/cover no-repeat}
 .hero-left{max-width:520px;position:relative}
