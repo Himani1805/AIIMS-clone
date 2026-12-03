@@ -95,6 +95,17 @@ footer{background:#0f172a;color:#e5e7eb;margin-top:8px}
 .rec-card h3{font-size:17px;font-weight:700;color:#111827;margin-bottom:6px}
 .rec-card p{font-size:13px;color:#6b7280}
 @media(max-width:900px){.rec-grid{grid-template-columns:1fr}}
+.kd-title{text-align:center;font-size:26px;font-weight:800;color:#111827;margin-bottom:12px}
+.kd-sub{text-align:center;font-size:14px;color:#6b7280;margin-bottom:18px}
+.kd-tabs{display:flex;gap:12px;justify-content:center;margin-bottom:32px;flex-wrap:wrap}
+.kd-tab{border:1px solid #93c5fd;background:#fff;color:#2563eb;border-radius:8px;padding:8px 18px;font-size:14px;font-weight:600;cursor:pointer;font-family:inherit}
+.kd-tab.active{background:#2563eb;color:#fff;border-color:#2563eb}
+.kd-wrap{max-width:1280px;margin:0 auto}
+.kd-block{margin-bottom:20px;background:#fff}
+.kd-head{background:#1f96d6;color:#fff;font-weight:700;font-size:15px;padding:11px 14px}
+.kd-row{display:flex;justify-content:space-between;gap:24px;padding:11px 14px;font-size:14px;color:#111827;border-bottom:1px solid #e5e7eb;background:#fff}
+.kd-row b{font-weight:600;text-align:right;flex-shrink:0}
+@media(max-width:700px){.kd-row{flex-direction:column;gap:2px}.kd-row b{text-align:left}}
 .ug-page{padding:44px 24px 64px;background:#f8fafc;min-height:60vh}
 .ug-head{display:flex;justify-content:space-between;align-items:flex-start;max-width:1200px;margin:0 auto 20px}
 .ug-head h1{font-size:36px;font-weight:800;color:#111827}
