@@ -1,5 +1,8 @@
 /* Polish layer for AIIMS Institute Main Portal (additive, loads after main-portal.css) */
 
+/* Top bar font icons: force dark glyphs like target site */
+#header img[alt*="font"] { filter: brightness(0); }
+
 /* Hindi text link (target site style) */
 .hindiLink { color: #000; text-decoration: none; font-size: 14px; align-self: center; }
 .hindiLink:hover { text-decoration: underline; color: #B54321; }
