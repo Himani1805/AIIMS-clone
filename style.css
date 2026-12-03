@@ -115,7 +115,7 @@ footer{background:#0f172a;color:#e5e7eb;margin-top:8px}
 .detail-body p{font-size:14px;color:#374151;margin:14px 0 26px}
 .detail-btns{display:flex;flex-wrap:wrap;gap:16px}
 .dark-btn{background:#1f2937;color:#fff;border:0;border-radius:999px;padding:14px 28px;font-size:15px;font-weight:600;cursor:pointer;font-family:inherit;display:flex;align-items:center;gap:8px}
-.support-hero{background:linear-gradient(90deg,#1e3a8a,#2563eb);color:#fff;text-align:center;padding:56px 24px 48px;margin:0 auto}
+.support-hero{background:linear-gradient(90deg,#1e3a8a,#2563eb);color:#fff;text-align:center;padding:56px 24px 48px;margin:0 -24px}
 .support-badge{display:inline-block;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:6px 14px;font-size:12px;font-weight:600;margin-bottom:22px}
 .support-hero h2{font-size:38px;font-weight:800;margin-bottom:14px}
 .support-hero p{font-size:14px;opacity:.9;max-width:640px;margin:0 auto 28px}
