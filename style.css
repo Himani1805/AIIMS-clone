@@ -68,7 +68,7 @@ footer{background:#0f172a;color:#e5e7eb;margin-top:8px}
 .foot-grid a{display:block;color:#d1d5db;font-size:14px;margin:9px 0}
 .foot-grid h3{font-size:16px;border-bottom:2px solid #38bdf8;display:inline-block;padding-bottom:5px;margin-bottom:14px}
 .foot-grid p{font-size:14px;line-height:1.7;color:#d1d5db}
-.foot-img{width:260px;height:auto;object-fit:contain;border-radius:6px;margin:4px 0 16px;display:block}
+.foot-img{width:260px;height:110px;object-fit:cover;border-radius:6px;margin:16px 0;display:block}
 .play-img{height:42px;width:auto;display:block;margin-top:14px}
 .pin{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;flex-shrink:0;border-radius:50%;background:#1e293b}
 .contact{display:flex;gap:12px;align-items:flex-start}
