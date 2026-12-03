@@ -24,7 +24,7 @@ a{color:#1d4ed8;text-decoration:none}
 .main-nav a svg{width:20px;height:20px;flex-shrink:0}
 .main-nav a:hover{background:#13137a}
 .hero{min-height:440px;display:flex;align-items:center;padding:36px 48px;background:url('bg.img') 75% center/cover no-repeat}
-.hero-left{max-width:600px;position:relative}
+.hero-left{max-width:600px;position:relative;background:rgba(255,255,255,.88);padding:22px 28px;border-radius:10px}
 .hero-seal{width:110px;height:110px;object-fit:contain;margin-bottom:12px}
 .hero-seal.small{width:56px;height:56px}
 .white-logo{filter:brightness(0) invert(1)}
