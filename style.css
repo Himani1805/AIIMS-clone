@@ -3,8 +3,8 @@ body{background:#f7f9fc;color:#1f2937}
 a{color:#1d4ed8;text-decoration:none}
 .notice-bar{background:#fde68a;color:#7c2d12;font-size:14px;padding:8px 14px;display:flex;gap:8px;align-items:center;overflow:hidden}
 .notice-bar .warn{color:#7c2d12;font-weight:800;flex-shrink:0;font-size:13px}
-.notice-bar .ticker a{color:#dc2626;font-weight:700;text-decoration:underline;text-underline-offset:2px;font-size:14px}
-.notice-bar .ticker a:hover{color:#991b1b}
+.notice-bar .ticker a{color:#7c2d12;font-weight:600;text-decoration:none;font-size:14px}
+.notice-bar .ticker a:hover{color:#7c2d12;text-decoration:underline}
 .ticker{overflow:hidden;flex:1}
 .ticker span{display:inline-block;padding-left:8px;white-space:nowrap;animation:tick 38s linear infinite}
 .ticker:hover span{animation-play-state:paused}
