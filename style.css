@@ -88,6 +88,13 @@ footer{background:#0f172a;color:#e5e7eb;margin-top:8px}
 .course-icon.purple{background:#a855f7}
 .course-card h3{font-size:19px;font-weight:700;color:#111827;margin-bottom:8px}
 .course-card p{font-size:13px;color:#6b7280}
+.rec-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:1200px;margin:0 auto}
+.rec-card{background:#fff;border:1px solid #eef2f7;border-radius:12px;padding:28px 20px;box-shadow:0 4px 14px rgba(0,0,0,.05);display:flex;flex-direction:column;align-items:center;text-align:center;min-height:190px;justify-content:center;text-decoration:none}
+.rec-icon{width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.rec-icon.orange{background:#f97316}.rec-icon.amber{background:#f59e0b}.rec-icon.blue{background:#2563eb}.rec-icon.red{background:#ef4444}.rec-icon.purple{background:#8b5cf6}.rec-icon.pink{background:#ec4899}.rec-icon.teal{background:#14b8a6}.rec-icon.green{background:#22c55e}
+.rec-card h3{font-size:17px;font-weight:700;color:#111827;margin-bottom:6px}
+.rec-card p{font-size:13px;color:#6b7280}
+@media(max-width:900px){.rec-grid{grid-template-columns:1fr}}
 .ug-page{padding:44px 24px 64px;background:#f8fafc;min-height:60vh}
 .ug-head{display:flex;justify-content:space-between;align-items:flex-start;max-width:1200px;margin:0 auto 20px}
 .ug-head h1{font-size:36px;font-weight:800;color:#111827}
