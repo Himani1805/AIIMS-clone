@@ -19,7 +19,7 @@ a{color:#1d4ed8;text-decoration:none}
 .header-actions button:hover{background:#13137a}
 .tr-btn .big-t{font-size:20px;line-height:1}
 .tr-btn .small-t{font-size:11px;line-height:1;margin-left:-1px}
-.main-nav{background:#1e3a8a;display:flex;flex-wrap:wrap;gap:2px;padding:0 10px}
+.main-nav{background:#1a1a9e;display:flex;flex-wrap:wrap;gap:2px;padding:0 20px}
 .main-nav a{color:#fff;padding:9px 12px;font-size:12px;font-weight:600;display:flex;align-items:center;gap:5px}
 .main-nav a svg{width:14px;height:14px;flex-shrink:0}
 .main-nav a:hover{background:#1d4ed8}
