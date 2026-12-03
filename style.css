@@ -23,7 +23,7 @@ a{color:#1d4ed8;text-decoration:none}
 .main-nav a{color:#fff;padding:12px 20px;font-size:17px;font-weight:500;display:flex;align-items:center;gap:10px}
 .main-nav a svg{width:20px;height:20px;flex-shrink:0}
 .main-nav a:hover{background:#13137a}
-.hero{min-height:420px;display:flex;align-items:center;padding:36px 48px;background:linear-gradient(90deg,rgba(255,255,255,1) 0%,rgba(255,255,255,.96) 26%,rgba(255,255,255,.45) 46%,rgba(255,255,255,0) 62%),url('https://www.aiims.edu/images/com_fwgallery/files/806/mid_aiims-entrance.JPG') center right/cover no-repeat}
+.hero{min-height:420px;display:flex;align-items:center;padding:36px 48px;background:linear-gradient(90deg,rgba(255,255,255,1) 0%,rgba(255,255,255,.96) 26%,rgba(255,255,255,.45) 46%,rgba(255,255,255,0) 62%),url('bg.img') center right/cover no-repeat}
 .hero-left{max-width:600px;position:relative}
 .hero-seal{width:110px;height:110px;object-fit:contain;margin-bottom:12px}
 .hero-seal.small{width:56px;height:56px}
