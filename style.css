@@ -20,7 +20,7 @@ a{color:#1d4ed8;text-decoration:none}
 .tr-btn .big-t{font-size:21px;line-height:1}
 .tr-btn .small-t{font-size:12px;line-height:1;margin-left:-1px}
 .main-nav{background:#000180;display:flex;flex-wrap:wrap;gap:6px;padding:4px 28px}
-.main-nav a{color:#fff;padding:12px 20px;font-size:18px;font-weight:500;display:flex;align-items:center;gap:10px}
+.main-nav a{color:#fff;padding:12px 20px;font-size:18px;font-weight:400;display:flex;align-items:center;gap:10px}
 .main-nav a svg{width:20px;height:20px;flex-shrink:0}
 .main-nav a:hover{background:#13137a}
 .hero{min-height:440px;display:flex;align-items:center;padding:36px 48px;background:url('images/bg.jpg') 75% center/cover no-repeat}
