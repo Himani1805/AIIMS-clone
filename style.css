@@ -1,5 +1,7 @@
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Rubik',system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+html{scroll-behavior:smooth}
 body{background:#f7f9fc;color:#1f2937}
+#contact{scroll-margin-top:16px}
 a{color:#1d4ed8;text-decoration:none}
 .notice-bar{background:#fde68a;color:#7c2d12;font-size:15px;padding:8px 14px;display:flex;gap:8px;align-items:center;overflow:hidden}
 .notice-bar .warn{color:#7c2d12;font-weight:800;flex-shrink:0;font-size:14px}
